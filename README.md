@@ -1,108 +1,99 @@
 # 📄 RAG-Based Conversational PDF Chatbot
 
-An AI-powered document question-answering application that enables users to upload PDF files and interact with them using natural language. The application leverages Retrieval-Augmented Generation (RAG) to provide accurate, context-aware answers from uploaded documents.
+An AI-powered document question-answering application that enables users to upload PDF documents and interact with them using natural language. Built using **Retrieval-Augmented Generation (RAG)**, the application combines semantic search with Large Language Models (LLMs) to deliver accurate, context-aware responses from uploaded documents.
 
 ---
 
 ## 🚀 Features
 
-- 📂 Upload one or multiple PDF documents
-- 💬 Conversational AI with chat history
-- 🔍 Retrieval-Augmented Generation (RAG)
-- 🧠 Semantic search using vector embeddings
-- 📑 Automatic document chunking
-- ⚡ Fast responses powered by Groq LLM
-- 🤖 Hugging Face Embeddings
-- 💻 Modern Streamlit Web Interface
-- 📚 Context-aware answers from uploaded PDFs
+* 📂 Upload and analyze one or multiple PDF documents
+* 💬 Conversational chat interface with contextual memory
+* 🔍 Retrieval-Augmented Generation (RAG) pipeline
+* 🧠 Semantic search using Hugging Face embeddings
+* 📑 Intelligent document chunking and indexing
+* ⚡ High-speed inference powered by Groq LLM
+* 📚 Context-aware answers with source-based retrieval
+* 💻 Interactive and responsive Streamlit web interface
 
 ---
 
 ## 🛠️ Tech Stack
 
-- Python
-- Streamlit
-- LangChain
-- ChromaDB
-- Hugging Face Embeddings
-- Groq API
-- PyMuPDF
-- PyPDF
-- Sentence Transformers
+| Category             | Technologies                       |
+| -------------------- | ---------------------------------- |
+| Programming Language | Python                             |
+| Framework            | Streamlit                          |
+| LLM Framework        | LangChain                          |
+| Vector Database      | ChromaDB                           |
+| Embeddings           | Hugging Face Sentence Transformers |
+| LLM                  | Groq API (Llama 3)                 |
+| PDF Processing       | PyMuPDF, PyPDF                     |
+| Version Control      | Git, GitHub                        |
 
 ---
 
 ## 📂 Project Structure
 
-```
-RAG-Based-Conversational-PDF-Chatbot
+```text
+pdf-qa-rag-system
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── .streamlit
+├── assets/
+│   ├── homepage.png
+│   └── chat.png
+├── .streamlit/
 │   └── secrets.toml
-└── assets
 ```
 
 ---
 
 ## ⚙️ Installation
 
-### 1️⃣ Clone the Repository
+### Clone Repository
 
 ```bash
-git clone https://github.com/ABHAYOJHA01/RAG-Based-Conversational-PDF-Chatbot.git
+git clone https://github.com/shubh-888/pdf-qa-rag-system.git
+cd pdf-qa-rag-system
 ```
 
-```bash
-cd RAG-Based-Conversational-PDF-Chatbot
-```
-
----
-
-### 2️⃣ Create Virtual Environment
-
-Windows
+### Create Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate
+### Activate Environment
+
+**Windows**
 
 ```bash
 .venv\Scripts\activate
 ```
 
----
-
-### 3️⃣ Install Dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
+### Configure Environment Variables
 
-### 4️⃣ Configure Secrets
+Create:
 
-Create
-
-```
+```text
 .streamlit/secrets.toml
 ```
 
-Add your Hugging Face token
+Add your Hugging Face API Token:
 
 ```toml
 HF_TOKEN="YOUR_HUGGINGFACE_TOKEN"
 ```
 
----
-
-### 5️⃣ Run Application
+### Run the Application
 
 ```bash
 streamlit run app.py
@@ -112,52 +103,59 @@ streamlit run app.py
 
 ## 📸 Application Preview
 
-> Add screenshots of your application here.
+### Home Page
 
-Example:
+<p align="center">
+<img src="assets/homepage.png" width="900"/>
+</p>
 
-```
-assets/homepage.png
-assets/chat.png
-```
+### Chat Interface
 
----
-
-## 🎯 How It Works
-
-1. Upload one or multiple PDF files.
-2. Documents are parsed using PyPDFLoader.
-3. Text is split into smaller chunks.
-4. Chunks are converted into embeddings.
-5. Embeddings are stored in ChromaDB.
-6. User questions retrieve the most relevant chunks.
-7. Groq LLM generates context-aware answers.
-8. Chat history is maintained for conversational interactions.
+<p align="center">
+<img src="assets/chat.png" width="900"/>
+</p>
 
 ---
 
-## 💡 Future Improvements
+## ⚡ Workflow
 
-- Multiple Vector Database Support
-- User Authentication
-- PDF Summarization
-- Source Citation
-- Voice-based Queries
-- Chat Export
-- Dark/Light Theme
-- Cloud Deployment
-
----
-
-## 👨‍💻 Author
-
-**Abhay Ojha**
-
-- GitHub: https://github.com/ABHAYOJHA01
-- LinkedIn: *(Add your LinkedIn profile here)*
+1. Upload one or multiple PDF documents.
+2. Extract text from uploaded PDFs.
+3. Split documents into semantic chunks.
+4. Generate vector embeddings using Hugging Face models.
+5. Store embeddings in ChromaDB.
+6. Retrieve the most relevant document chunks.
+7. Generate context-aware responses using Groq LLM.
+8. Display answers through an interactive chat interface.
 
 ---
 
-## ⭐ If you found this project useful
+## 🌟 Future Enhancements
 
-Please consider giving this repository a ⭐ on GitHub.
+* User Authentication
+* Multi-Document Knowledge Base
+* PDF Summarization
+* Source Citation
+* Chat History Export
+* Voice-based Queries
+* Cloud Deployment
+* Dark/Light Theme Support
+
+---
+
+## 👨‍💻 About the Author
+
+**Shubham Maddhesiya**
+
+Passionate Software Developer with an interest in Artificial Intelligence, Retrieval-Augmented Generation (RAG), and Full-Stack Development. Focused on building scalable, user-centric applications using modern technologies.
+
+* **GitHub:** https://github.com/shubh-888
+* **LinkedIn:** https://www.linkedin.com/in/shubham-maddhesiya-bb0031314/
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
+
+Contributions, suggestions, and feedback are always welcome!
